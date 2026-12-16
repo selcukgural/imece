@@ -37,7 +37,7 @@ signal-hook = { version = "=0.4.6", default-features = false }
 # mail), one SQLite file; bundled, so the build needs no system library.
 rusqlite = { version = "=0.41.1", default-features = false, features = ["bundled"] }
 # Journal and story events as JSON in that file.
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.230", features = ["derive"] }
 
 [dev-dependencies]
 # A daemon that speaks Lonca's protocol, for the store's tests.
