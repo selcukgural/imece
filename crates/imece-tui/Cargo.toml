@@ -26,7 +26,7 @@ imece-agent = { workspace = true }
 # Wrapping a conversation by cell width, so every row keeps its gutter.
 unicode-width = "=0.2.3"
 # The arguments of agents' tool calls.
-serde_json = "=1.0.154"
+serde_json = "=1.0.157"
 # The local clock for live agents (`localtime_r`).
 libc = "=0.2.191"
 # A change of the terminal's size wakes the main loop's wait (`input::Wake`):

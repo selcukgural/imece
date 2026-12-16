@@ -20,4 +20,4 @@ doctest = false
 imece-agent = { workspace = true }
 # `paths.rs` of the screen, taken in whole, derives them.
 serde = { version = "=1.0.229", features = ["derive"] }
-serde_json = "=1.0.154"
+serde_json = "=1.0.157"
