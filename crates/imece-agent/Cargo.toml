@@ -17,7 +17,7 @@ fake = []
 
 [dependencies]
 # Process groups (`killpg`): an agent's tools must die with the agent.
-libc = "=0.2.191"
+libc = "=0.2.192"
 # Numbers read exactly (`float_roundtrip`): a yes gives a tool call's input
 # back as the session sent it (`claude::decision`), not a float off by one
 # in its last place (record 139, the fuzzer's first find).
